@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Bunpou JLPT N2",
+    "language": "id",
+    "source_scope": "Materi awal/contoh aplikasi. Belum mencakup seluruh halaman 160–269 buku.",
+    "note": "Penjelasan dan contoh kalimat disusun ulang secara orisinal untuk belajar."
+  },
+  "groups": ["ものシリーズ", "評価・判断", "その他"],
+  "items": [
+    {"id":"n2-001","group":"ものシリーズ","pattern":"～ものだ／～もんだ","meaning":"Memang begitulah; sudah sewajarnya","explanation":"Dipakai untuk menyatakan hal yang dianggap wajar, sifat umum, atau kebenaran yang sering terjadi. Dapat juga dipakai untuk memberi nasihat atau mengingatkan sesuatu yang seharusnya dilakukan.","formation":"Kata kerja bentuk kamus / bentuk nai + ものだ","example":"初めての仕事は、誰でも緊張するものだ。","furigana":"初（はじ）めての仕事（しごと）は、誰（だれ）でも緊張（きんちょう）するものだ。","translation":"Pekerjaan pertama memang membuat siapa pun merasa gugup.","page":160},
+    {"id":"n2-002","group":"ものシリーズ","pattern":"～ものではない","meaning":"Tidak seharusnya; jangan sampai","explanation":"Digunakan untuk menyatakan larangan atau nasihat bahwa suatu tindakan tidak patut dilakukan.","formation":"Kata kerja bentuk kamus + ものではない","example":"人の努力を簡単に笑うものではない。","furigana":"人（ひと）の努力（どりょく）を簡単（かんたん）に笑（わら）うものではない。","translation":"Jangan meremehkan usaha orang lain begitu saja.","page":160},
+    {"id":"n2-003","group":"ものシリーズ","pattern":"～ものだ（感慨）","meaning":"Alangkah; benar-benar…","explanation":"Dipakai ketika pembicara mengungkapkan perasaan atau kesan yang kuat terhadap sesuatu.","formation":"Bentuk biasa (な-adjektiva + な) + ものだ","example":"時間が過ぎるのは本当に早いものだ。","furigana":"時間（じかん）が過（す）ぎるのは本当（ほんとう）に早（はや）いものだ。","translation":"Waktu benar-benar berlalu dengan cepat.","page":161},
+    {"id":"n2-004","group":"ものシリーズ","pattern":"～というものだ","meaning":"Itulah yang disebut…; memang…","explanation":"Dipakai untuk menyampaikan penilaian atau definisi yang dianggap umum dan tepat oleh pembicara.","formation":"Kata benda + というものだ","example":"困ったときに助け合うのが、本当の友達というものだ。","furigana":"困（こま）ったときに助（たす）け合（あ）うのが、本当（ほんとう）の友達（ともだち）というものだ。","translation":"Saling membantu saat kesulitan, itulah yang disebut teman sejati.","page":162},
+    {"id":"n2-005","group":"ものシリーズ","pattern":"～というものではない","meaning":"Bukan berarti selalu…","explanation":"Menunjukkan bahwa sesuatu tidak selalu benar atau tidak dapat dinilai secara mutlak hanya dari satu sisi.","formation":"Bentuk biasa + というものではない","example":"値段が高ければ、必ず品質がいいというものではない。","furigana":"値段（ねだん）が高（たか）ければ、必（かなら）ず品質（ひんしつ）がいいというものではない。","translation":"Bukan berarti kualitasnya pasti bagus hanya karena harganya mahal.","page":162},
+    {"id":"n2-006","group":"ものシリーズ","pattern":"～ものの","meaning":"Meskipun; walaupun","explanation":"Menghubungkan dua keadaan yang berlawanan: hal pertama terjadi, tetapi hasil atau kenyataannya tidak sesuai harapan.","formation":"Bentuk biasa + ものの","example":"日本語を勉強し始めたものの、話す機会があまりない。","furigana":"日本語（にほんご）を勉強（べんきょう）し始（はじ）めたものの、話（はな）す機会（きかい）があまりない。","translation":"Meskipun sudah mulai belajar bahasa Jepang, kesempatan berbicara masih sedikit.","page":163}
+  ]
+}
