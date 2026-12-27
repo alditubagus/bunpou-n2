@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="Aplikasi belajar Bunpou JLPT N2: hafalan, contoh kalimat, furigana, dan kuis.">
+  <title>Bunpou N2 — Belajar & Kuis</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Bunpou N2 beranda"><span class="brand-mark">文</span><span><b>Bunpou N2</b><small>Belajar sedikit demi sedikit</small></span></a>
+    <button id="installBtn" class="install-btn" hidden>Pasang aplikasi</button>
+  </header>
+  <main class="container">
+    <section class="hero" id="home">
+      <p class="eyebrow">JLPT N2 • GRAMMAR</p>
+      <h1>Belajar Bunpou N2<br><span>lebih terarah.</span></h1>
+      <p class="hero-copy">Pelajari pola tata bahasa, pahami contoh, lalu uji pemahamanmu.</p>
+      <div class="stats"><div><strong id="totalCount">0</strong><span>Materi</span></div><div><strong id="learnedCount">0</strong><span>Dipelajari</span></div><div><strong id="bestScore">—</strong><span>Skor terbaik</span></div></div>
+    </section>
+    <nav class="tabs" aria-label="Navigasi utama"><button class="tab active" data-view="hafalan">Hafalan</button><button class="tab" data-view="kuis">Kuis</button></nav>
+    <section id="hafalanView" class="view">
+      <div class="section-heading"><div><p class="eyebrow">MATERI</p><h2>Daftar Bunpou</h2></div><input id="searchInput" class="search" type="search" placeholder="Cari pola atau arti…" aria-label="Cari Bunpou"></div>
+      <div id="groupFilters" class="filters"></div>
+      <div id="grammarList" class="grammar-list"></div>
+    </section>
+    <section id="kuisView" class="view" hidden>
+      <div class="section-heading"><div><p class="eyebrow">LATIHAN</p><h2>Kuis Bunpou</h2></div><span id="quizProgress" class="progress-label">Siap mulai</span></div>
+      <div id="quizStart" class="quiz-panel"><div class="quiz-icon">問</div><h3>Uji pemahamanmu</h3><p>Pilih jawaban yang paling tepat. Setiap soal memiliki terjemahan dan pembahasan.</p><button id="startQuiz" class="primary-btn">Mulai kuis</button></div>
+      <div id="quizArea" class="quiz-panel" hidden></div>
+      <div id="quizResult" class="quiz-panel" hidden></div>
+    </section>
+    <footer><span>Belajar konsisten, satu pola setiap hari.</span><span id="offlineStatus">Memeriksa koneksi…</span></footer>
+  </main>
+  <dialog id="detailDialog" class="detail-dialog"><button class="close-btn" id="closeDialog" aria-label="Tutup">×</button><div id="detailContent"></div></dialog>
+  <script src="js/storage.js"></script><script src="js/hafalan.js"></script><script src="js/kuis.js"></script><script src="js/app.js"></script>
+</body>
+</html>
