@@ -1,7 +1,0 @@
-document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t===tab));const quiz=tab.dataset.view==='kuis';document.getElementById('hafalanView').hidden=quiz;document.getElementById('kuisView').hidden=!quiz;}));
-document.getElementById('searchInput').addEventListener('input',renderGrammar);
-document.getElementById('closeDialog').addEventListener('click',()=>document.getElementById('detailDialog').close());
-document.getElementById('startQuiz').addEventListener('click',startQuiz);
-function updateNetwork(){document.getElementById('offlineStatus').textContent=navigator.onLine?'Online':'Mode offline';}window.addEventListener('online',updateNetwork);window.addEventListener('offline',updateNetwork);updateNetwork();
-(async()=>{try{await Promise.all([loadGrammar(),loadQuiz()]);}catch(e){document.getElementById('grammarList').textContent='Data gagal dimuat. Periksa file data dan jalankan melalui GitHub Pages atau server lokal.';console.error(e);}if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(console.warn));}})();
-let installPrompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;document.getElementById('installBtn').hidden=false;});document.getElementById('installBtn').addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;document.getElementById('installBtn').hidden=true;});
